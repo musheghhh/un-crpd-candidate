@@ -1,0 +1,2 @@
+/* /index.html 200
+# Ensure that non-existent files also redirect to index.html

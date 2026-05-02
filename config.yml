@@ -1,0 +1,71 @@
+backend:
+  name: git-gateway
+  branch: main # Change to your default branch
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "posts"
+    label: "Articles"
+    folder: "src/content/posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Publish Date", name: "date", widget: "datetime" }
+      - { label: "Summary", name: "summary", widget: "text" }
+      - { label: "Cover Image", name: "image", widget: "image", required: false }
+      - { label: "Category", name: "category", widget: "select", options: ["Diplomacy", "Advocacy", "Policy", "News"] }
+      - { label: "Body", name: "body", widget: "markdown" }
+      - { label: "SEO Title", name: "seo_title", widget: "string", required: false }
+      - { label: "SEO Description", name: "seo_description", widget: "text", required: false }
+
+  - name: "pages"
+    label: "Pages"
+    files:
+      - label: "About Page"
+        name: "about"
+        file: "src/content/pages/about.json"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Hero Text", name: "hero_text", widget: "text" }
+          - { label: "Vision Statement", name: "vision", widget: "text" }
+          - { label: "Profile Image", name: "image", widget: "image" }
+      
+      - label: "Home Hero"
+        name: "home"
+        file: "src/content/pages/home.json"
+        fields:
+          - { label: "Hero Title", name: "hero_title", widget: "string" }
+          - { label: "Hero Subtitle", name: "hero_subtitle", widget: "text" }
+          - { label: "Candidate Tag", name: "candidate_tag", widget: "string" }
+
+  - name: "priorities"
+    label: "Priorities"
+    file: "src/content/settings/priorities.json"
+    fields:
+      - label: "Strategic Priorities"
+        name: "priorities"
+        widget: "list"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Description", name: "description", widget: "text" }
+          - { label: "Icon", name: "icon", widget: "select", options: ["Users", "Gavel", "Network", "Layers", "Globe", "BarChart"] }
+          - { label: "Color Class", name: "color", widget: "select", options: ["bg-primary", "bg-secondary", "bg-tertiary"] }
+
+  - name: "settings"
+    label: "Settings"
+    delete: false
+    editor:
+      preview: false
+    files:
+      - label: "Site Configuration"
+        name: "site"
+        file: "src/content/settings/site.json"
+        fields:
+          - { label: "Site Name", name: "name", widget: "string" }
+          - { label: "Site Description", name: "description", widget: "text" }
+          - { label: "Contact Email", name: "email", widget: "string" }
+          - { label: "Phone", name: "phone", widget: "string" }
+          - { label: "Location", name: "location", widget: "string" }

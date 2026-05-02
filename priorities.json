@@ -1,0 +1,28 @@
+{
+  "priorities": [
+    {
+      "title": "Proactive Engagement of Organisations",
+      "description": "Ensuring that the voices of persons with disabilities and their representative organizations are central to all UN CRPD processes.",
+      "icon": "Users",
+      "color": "bg-secondary"
+    },
+    {
+      "title": "Advancing the Development of CRPD standards",
+      "description": "Strengthening the legal frameworks and interpretive guidance to adapt to emerging global challenges.",
+      "icon": "Gavel",
+      "color": "bg-primary"
+    },
+    {
+      "title": "Strengthening Coherence across the UN system",
+      "description": "Fostering collaboration between UN agencies to ensure disability rights are mainstreamed.",
+      "icon": "Network",
+      "color": "bg-secondary"
+    },
+    {
+      "title": "Deepening Intersectional Analysis",
+      "description": "Addressing multiple forms of discrimination by integrating gender, age, and socioeconomic perspectives.",
+      "icon": "Layers",
+      "color": "bg-primary"
+    }
+  ]
+}

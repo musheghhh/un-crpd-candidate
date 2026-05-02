@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1F1C1F;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1F1C1F;
+  --color-on-primary-container: #ffffff;
+  
+  --color-secondary: #8AB1C6;
+  --color-on-secondary: #1F1C1F;
+  --color-secondary-light: #C5D8E3;
+  --color-secondary-container: #8AB1C6;
+  --color-on-secondary-container: #1F1C1F;
+  
+  --color-tertiary: #375C72;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #375C72;
+  --color-on-tertiary-container: #ffffff;
+  
+  --color-surface: #F2F0EF;
+  --color-on-surface: #1F1C1F;
+  --color-surface-variant: #e0dedd;
+  --color-on-surface-variant: #1F1C1F;
+  
+  --color-outline: #1F1C1F;
+  --color-outline-variant: #dcdad9;
+  
+  --color-surface-container-low: #ebebec;
+  --color-surface-container: #e2e2e3;
+  --color-surface-container-high: #d9d9da;
+  --color-surface-container-highest: #d0d0d1;
+  --color-surface-container-lowest: #ffffff;
+
+  --font-headline: "Montserrat", sans-serif;
+  --font-body: "Montserrat", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+
+  *:focus-visible {
+    @apply outline-4 outline-primary outline-offset-4;
+    outline-style: solid !important;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
